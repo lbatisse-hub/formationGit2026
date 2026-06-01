@@ -1,5 +1,5 @@
 lion
-chat
+chats
 chien
 poule
 tigre
