@@ -2,3 +2,5 @@ lion
 chat
 chien
 poule
+tigre
+serpent
