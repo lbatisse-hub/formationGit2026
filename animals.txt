@@ -1,9 +1,5 @@
 lion
-<<<<<<< HEAD
-chat mignon
-=======
 chats
->>>>>>> test
 chien
 poule
 tigre
